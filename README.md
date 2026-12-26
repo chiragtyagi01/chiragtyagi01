@@ -1,6 +1,6 @@
 <p align="right"> <img src="https://komarev.com/ghpvc/?username=Chiragtyagi01&label=Profile%20views&color=0e75b6&style=flat" alt="Chiragtyagi01" /> </p>
 <h1 align="center">
-   <a href="https://github.com/Chiragtyagi01"><img src="https://readme-typing-svg.demolab.com?font=Righteous&weight=500&size=35&duration=4000&pause=0200&center=true&vCenter=true&random=false&width=600&height=70&lines=Hi+There!+%F0%9F%91%8B;I%27m+Chirag+Tyagi;Full-Stack+Web+Developer;" alt="Typing SVG" /></a>
+   <a href="https://chiragtyagi.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Righteous&weight=500&size=35&duration=4000&pause=0200&center=true&vCenter=true&random=false&width=600&height=70&lines=Hi+There!+%F0%9F%91%8B;I%27m+Chirag+Tyagi;Full-Stack+Web+Developer;" alt="Typing SVG" /></a>
 </h1>
 
 <h3 align="center">A Full-Stack Web Developer & Software Engineer from India 🇮🇳</h3>
@@ -13,6 +13,8 @@
 - 🌱 I’m currently learning **Next.js and Advanced Data Structures & Algorithms in Java**
 
 - 📫 How to reach me: **chiragtyagiofficial@gmail.com**
+
+- 💼 Portfolio [Chirag Tyagi](https://chiragtyagi.vercel.app)
 
 - 👨‍💻 All of my projects are available at [Github](https://github.com/Chiragtyagi01)
 
